@@ -132,7 +132,7 @@ export function Hero() {
             
             <div className="text-neutral-500 mb-8">
               <p>NTU Computer Science &</p>
-              <p>Business Analytics Student</p>
+              <p>Business Double Degree Student</p>
             </div>
             
             <div className="flex gap-4 text-neutral-400">
